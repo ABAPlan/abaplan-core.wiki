@@ -17,7 +17,7 @@ The objective of the core project is to provide a first stable version. We will 
 * Rest API mock : https://github.com/typicode/json-server
 
 ## Reflexion
-* A commit message shows whether a developer is a good collaborator. <cite>Peter Hutterer</cite>
+* "A commit message shows whether a developer is a good collaborator" <cite>Peter Hutterer</cite>
 * Use this tip for a good summary commit name : If applied, this commit will <Summary of the commit>
 
 ## To read
