@@ -20,7 +20,7 @@ The objective of the core project is to provide a first stable version. We will 
 > A commit message shows whether a developer is a good collaborator.
 > -- <cite>Peter Hutterer</cite>
 
-* Use this tip for a good summary commit name : If applied, this commit will <Summary of the commit>
+* Use this tip for a good summary commit name : If applied, this commit will `<Summary of the commit>`
 
 ## Good practice documentation
 * Angular2 Style Guide : https://github.com/johnpapa/angular-styleguide/tree/master/a2
