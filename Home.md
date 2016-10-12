@@ -23,5 +23,5 @@ The objective of the core project is to provide a first stable version. We will 
 * Use this tip for a good summary commit name : If applied, this commit will `<Summary of the commit>`
 
 ## Good practice documentation
-* Angular2 Style Guide : https://github.com/johnpapa/angular-styleguide/tree/master/a2
+* Angular2 Style Guide : https://angular.io/docs/ts/latest/guide/style-guide.html
 * Commit subject : http://chris.beams.io/posts/git-commit/
