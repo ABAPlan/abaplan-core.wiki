@@ -11,6 +11,10 @@ The objective of the core project is to provide a first stable version. We will 
 * **TypeScript** is an OpenSource language transpiling into JavaScript. It's a superset of JS and enhance type safety.
 * **MongoDB** will be used for the database because most data are formatted JSON.
 
+## Dev dependencies
+* npm install typings --global
+* typings install --global github:Esri/jsapi-resources/3.x/typescript/arcgis-js-api.d.ts
+
 ## Useful tools 
 * npm
 * angular-cli : https://github.com/angular/angular-cli
